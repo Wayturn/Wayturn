@@ -8,6 +8,9 @@ I work on backend systems and explore how AI-assisted engineering can make softw
 
 ## Selected Work
 
+### [Enterprise System Modernization](https://wayturn.dev/projects/enterprise-modernization)
+Technical discovery and proof-of-concept planning for an enterprise backend modernization toward .NET 10 and ASP.NET Core. This case is ongoing and shares the general engineering approach without identifying internal systems; the broader migration is not complete.
+
 ### [DevAgent](https://github.com/Wayturn/DevAgent)
 An inspectable AI developer workflow and lightweight agent-harness experiment built around explicit command, tool, prompt, orchestration, and trace boundaries.
 
